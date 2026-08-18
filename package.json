@@ -1,0 +1,17 @@
+{
+  "name": "job-ingestion-pipeline",
+  "version": "1.0.0",
+  "description": "Resilient job-listing ingestion pipeline demo — pulls from Arbeitnow public API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
